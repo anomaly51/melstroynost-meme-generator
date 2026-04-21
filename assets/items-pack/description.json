@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "name": "iPhone",
+      "description": "Современный смартфон черного цвета. Лежит горизонтально, экраном вверх. Экран выключен, корпус гладкий с металлическими гранями.",
+      "filename": "iphone_static.png"
+    },
+    {
+      "name": "Банка Revo",
+      "description": "Классическая алюминиевая банка энергетика Рево.",
+      "filename": "revo_can.png"
+    },
+    {
+      "name": "Бутылка чекушки",
+      "description": "Бутылка чекушки",
+      "filename": "chekushka-bottle.png"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    container_name: melstroy_generator
+    env_file:
+      - .env
+    volumes:
+      - ./assets:/app/assets
+      - ./src:/app/src
+    environment:
+      - PYTHONUNBUFFERED=1
+
